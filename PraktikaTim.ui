@@ -6,21 +6,57 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>808</width>
-    <height>583</height>
+    <width>358</width>
+    <height>325</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
   </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-color: #E8F5E9;
+}
+
+QLabel {
+    color: darkgreen;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+QGroupBox {
+    background-color: white;
+    border: 3px solid green;
+    color: darkgreen;
+}
+
+ #button_close {
+    background-color: red;
+    color: white;
+    border: 2px solid darkred;
+    font-size: 12pt;
+    font-weight: bold;
+}
+ #button_open {
+    background-color: green;
+    color: white;
+    border: 2px solid darkgreen;
+    font-size: 12pt;
+    font-weight: bold;
+}
+QRadioButton {
+    color: darkgreen;
+    font-size: 11pt;
+}</string>
+  </property>
   <widget class="QWidget" name="centralwidget">
    <widget class="QGroupBox" name="groupBox_mode">
     <property name="geometry">
      <rect>
-      <x>170</x>
-      <y>50</y>
-      <width>243</width>
-      <height>230</height>
+      <x>0</x>
+      <y>0</y>
+      <width>351</width>
+      <height>281</height>
      </rect>
     </property>
     <property name="title">
