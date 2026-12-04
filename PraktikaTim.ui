@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>711</width>
-    <height>621</height>
+    <width>747</width>
+    <height>657</height>
    </rect>
   </property>
   <property name="maximumSize">
@@ -59,6 +59,12 @@ QRadioButton {
    <layout class="QVBoxLayout" name="verticalLayout_2">
     <item>
      <widget class="QGroupBox" name="groupBox_mode">
+      <property name="maximumSize">
+       <size>
+        <width>800</width>
+        <height>700</height>
+       </size>
+      </property>
       <property name="title">
        <string>Система управления жалюзи</string>
       </property>
@@ -92,11 +98,22 @@ QRadioButton {
         </widget>
        </item>
        <item>
-        <widget class="QLabel" name="label_angle">
-         <property name="text">
-          <string>Угол поворота: 90*</string>
-         </property>
-        </widget>
+        <layout class="QHBoxLayout" name="horizontalLayout_2">
+         <item>
+          <widget class="QLabel" name="label_angle">
+           <property name="text">
+            <string>Угол поворота</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="label_2">
+           <property name="text">
+            <string>90</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
        </item>
        <item>
         <widget class="QSlider" name="horizontalSlider">
@@ -145,5 +162,22 @@ QRadioButton {
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
  <resources/>
- <connections/>
+ <connections>
+  <connection>
+   <sender>horizontalSlider</sender>
+   <signal>valueChanged(int)</signal>
+   <receiver>label_2</receiver>
+   <slot>setNum(int)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>376</x>
+     <y>403</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>382</x>
+     <y>362</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
 </ui>
