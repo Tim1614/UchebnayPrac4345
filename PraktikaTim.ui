@@ -53,6 +53,13 @@ QGroupBox {
 QRadioButton {
     color: darkgreen;
     font-size: 11pt;
+}
+#btnClear {
+    background-color: blue;
+    color: white;
+    border: 2px solid darkblue;
+    font-size: 12pt;
+    font-weight: bold;
 }</string>
   </property>
   <widget class="QWidget" name="centralwidget">
@@ -147,6 +154,13 @@ QRadioButton {
         </layout>
        </item>
        <item>
+        <widget class="QPushButton" name="btnClear">
+         <property name="text">
+          <string>Очистить журнал</string>
+         </property>
+        </widget>
+       </item>
+       <item>
         <widget class="QLabel" name="label_status">
          <property name="text">
           <string>Состояние: Промежуточное положение</string>
@@ -156,7 +170,7 @@ QRadioButton {
        <item>
         <widget class="QTabWidget" name="tabWidget">
          <property name="currentIndex">
-          <number>1</number>
+          <number>0</number>
          </property>
          <widget class="QWidget" name="tab">
           <attribute name="title">
