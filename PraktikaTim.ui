@@ -60,7 +60,19 @@ QRadioButton {
     border: 2px solid darkblue;
     font-size: 12pt;
     font-weight: bold;
-}</string>
+}
+ #spinBoxLow {
+    background-color: white;
+    color: green;
+    border: 2px solid darkgreen;
+    font-size: 12pt;
+    font-weight: bold;}
+#spinBoxHigh {
+    background-color: white;
+    color: green;
+    border: 2px solid darkgreen;
+    font-size: 12pt;
+    font-weight: bold;}</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QVBoxLayout" name="verticalLayout_2">
@@ -101,6 +113,34 @@ QRadioButton {
         <widget class="QRadioButton" name="radio_manual">
          <property name="text">
           <string>Ручной режим</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_Low">
+         <property name="text">
+          <string>Минимальный порог:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="spinBoxLow">
+         <property name="maximum">
+          <number>1023</number>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_High">
+         <property name="text">
+          <string>Максимальный порог:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="spinBoxHigh">
+         <property name="maximum">
+          <number>1023</number>
          </property>
         </widget>
        </item>
